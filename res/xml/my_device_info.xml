@@ -27,6 +27,11 @@
         android:selectable="false"
         settings:isPreferenceVisible="false"/>
 
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="agamos_about_banner"
+        android:layout="@layout/agamos_about_banner"
+        android:selectable="false" />
+
     <PreferenceCategory
         android:key="basic_info_category"
         android:selectable="false"
@@ -149,7 +154,7 @@
         <Preference
             android:key="lineage_os_version"
             android:order="43"
-            android:title="@*lineageos.platform:string/lineage_version"
+            android:title="@string/agamos_version_title"
             android:summary="@string/summary_placeholder"
             settings:enableCopying="true"
             settings:controller="com.android.settings.deviceinfo.firmwareversion.LineageVersionDetailPreferenceController"/>

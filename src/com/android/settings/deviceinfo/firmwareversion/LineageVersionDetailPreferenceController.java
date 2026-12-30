@@ -77,8 +77,9 @@ public class LineageVersionDetailPreferenceController extends BasePreferenceCont
 
     @Override
     public CharSequence getSummary() {
-        return SystemProperties.get(KEY_LINEAGE_VERSION_PROP,
-                mContext.getString(R.string.unknown));
+        String version = SystemProperties.get(KEY_LINEAGE_VERSION_PROP);
+        return version.isEmpty() ? mContext.getString(R.string.unknown)
+                : mContext.getString(R.string.agamos_version_summary, version);
     }
 
     @Override
