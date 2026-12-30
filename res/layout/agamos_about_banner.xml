@@ -1,30 +1,115 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- SPDX-License-Identifier: Apache-2.0 -->
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<com.android.settings.deviceinfo.aboutphone.AgamOsAboutHeader
+    xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_marginHorizontal="16dp"
     android:layout_marginVertical="8dp"
-    android:background="@drawable/agamos_about_background"
-    android:gravity="center"
+    android:gravity="center_horizontal"
     android:orientation="vertical"
-    android:paddingHorizontal="24dp"
-    android:paddingVertical="24dp">
+    android:paddingVertical="12dp">
 
     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:accessibilityHeading="true"
+        android:layout_width="96dp"
+        android:layout_height="132dp"
+        android:background="@drawable/agamos_about_background"
+        android:gravity="center"
         android:text="@string/agamos_name"
         android:textColor="#F5F1FF"
-        android:textSize="36sp"
+        android:textSize="16sp"
         android:textStyle="bold|italic" />
 
     <TextView
+        android:id="@+id/agamos_device_name"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:text="@string/agamos_codename"
-        android:textColor="#E6C1CE"
-        android:textSize="16sp" />
-</LinearLayout>
+        android:layout_marginTop="16dp"
+        android:accessibilityHeading="true"
+        android:gravity="center"
+        android:textAppearance="?android:attr/textAppearanceLarge" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/agamos_about_background"
+        android:baselineAligned="false"
+        android:orientation="horizontal"
+        android:padding="12dp">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="3dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/agamos_model_title"
+                android:textColor="#F5F1FF"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/agamos_model"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:textColor="#DDD5EE" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="3dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/agamos_maintainer_title"
+                android:textColor="#F5F1FF"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/agamos_maintainer_value"
+                android:textColor="#DDD5EE" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="3dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/agamos_version_title"
+                android:textColor="#F5F1FF"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/agamos_release"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:textColor="#DDD5EE" />
+        </LinearLayout>
+    </LinearLayout>
+</com.android.settings.deviceinfo.aboutphone.AgamOsAboutHeader>

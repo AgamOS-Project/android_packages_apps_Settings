@@ -40,7 +40,9 @@
     <!-- Device Info screen. LineageOS legal. -->
     <string name="lineagelicense_title">LineageOS legal</string>
     <string name="agamos_name" translatable="false">AgamOS</string>
-    <string name="agamos_codename" translatable="false">Aqueous</string>
+    <string name="agamos_model_title">Model</string>
+    <string name="agamos_maintainer_title">Maintainer</string>
+    <string name="agamos_maintainer_value" translatable="false">\@agam778</string>
     <string name="agamos_version_title">AgamOS version</string>
     <string name="agamos_version_summary">%1$s Aqueous</string>
 
