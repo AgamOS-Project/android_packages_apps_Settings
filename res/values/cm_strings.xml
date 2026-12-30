@@ -42,7 +42,7 @@
     <string name="agamos_name" translatable="false">AgamOS</string>
     <string name="agamos_codename" translatable="false">Aqueous</string>
     <string name="agamos_version_title">AgamOS version</string>
-    <string name="agamos_version_summary">Aqueous (%1$s)</string>
+    <string name="agamos_version_summary">%1$s Aqueous</string>
 
     <!-- [CHAR LIMIT=NONE] Device Info screen. Countdown for user taps to enable development settings -->
     <string name="show_dev_countdown_cm">{count, plural,
